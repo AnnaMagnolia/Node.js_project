@@ -1,0 +1,21 @@
+{
+  "name": "note-app",
+  "version": "1.0.1",
+  "description": "This is simple NodeJS Application",
+  "keywords": [
+    "node",
+    "javascript"
+  ],
+  "license": "ISC",
+  "author": "Anna Shigapova <a@gmail.ru>",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@types/yargs": "^17.0.33",
+    "chalk": "^4.1.2",
+    "yargs": "^17.2.1"
+  }
+}
